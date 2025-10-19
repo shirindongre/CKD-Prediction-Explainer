@@ -1,0 +1,23 @@
+# Virtual Environment
+ckd_env/
+.venv/
+venv/
+
+# Python Artifacts
+__pycache__/
+*.pyc
+*.log
+.mypy_cache/
+.pytest_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+.vscode/
+
+# Model Files 
+*.pkl
+*.joblib
+
+# Operating System Files
+.DS_Store
+Thumbs.db
